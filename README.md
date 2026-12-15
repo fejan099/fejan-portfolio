@@ -1,6 +1,6 @@
 # Fejan Khan | Data Analyst Portfolio
 
-[**View live portfolio**](https://fejankhann.vercel.app/) · [Resume](Fejan-Khan-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/fejan-khan-8503642b5/) · [Streamlit](https://share.streamlit.io/user/fejan099)
+[**View live portfolio**](https://fejankhann-dkgzykmlz-fejankhan5739-3462.vercel.app/) · [Resume](Fejan-Khan-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/fejan-khan-8503642b5/) · [Streamlit](https://share.streamlit.io/user/fejan099)
 
 I’m Fejan, an AI and Data Science undergraduate in Bhopal, India. I use SQL, Python, Excel and Power BI to investigate business questions. This portfolio brings together my café location analysis, an interactive SQL practice environment and my e-commerce internship at ApexPlanet.
 
