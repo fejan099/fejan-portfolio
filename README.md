@@ -19,7 +19,7 @@ With a monthly rent ceiling of ₹80,000, **Hoshangabad Road** became the highes
 
 ### SQL Lab · Who spent the most?
 
-The portfolio includes **30 exercises across three levels** and six sample tables. To try the query below, open [Selected work](https://fejan-khan-analytics.broadboar256.chatgpt.site/#work), choose **Practice SQL** and paste it into the editor. Select **Run SQL** to see the three highest-spending customers.
+The portfolio includes **30 exercises across three levels** and six sample tables. To try the query below, open [Selected work](https://fejankhann.vercel.app/#work), choose **Practice SQL** and paste it into the editor. Select **Run SQL** to see the three highest-spending customers.
 
 ```sql
 SELECT c.CustomerName, ROUND(SUM(o.Amount), 2) AS total_spend
@@ -34,7 +34,7 @@ In the sample data, Moroccan Spices leads with 916.50. The practice editor runs 
 
 ## ApexPlanet · Data Analytics Internship
 
-**1 October – 29 November 2026** · [Internship portfolio](https://github.com/fejan099/FEJAN-KHAN-DataAnalyst-Internship-Portfolio) · [Interactive dashboard](https://fejan-khan-analytics.broadboar256.chatgpt.site/#sales-preview)
+**1 October – 29 November 2026** · [Internship portfolio](https://github.com/fejan099/FEJAN-KHAN-DataAnalyst-Internship-Portfolio) · [Interactive dashboard](https://fejankhann.vercel.app/#sales-preview)
 
 | Task | What I worked on |
 | --- | --- |
@@ -53,7 +53,7 @@ The two sales totals come from separate datasets with overlapping dates. Adding 
 | Task 3 · E-commerce dashboard | 1 Jan 2025 – 1 Jan 2026 | 1,000 | ₹139.40M |
 | Task 4 · Discount and margin study | Jan 2024 – Dec 2025 | 1,200 | ₹71.40M |
 
-[Internship report](ApexPlanet-Report.pdf) · [Capstone slides](ApexPlanet-Capstone.pdf) · [Completion certificate](ApexPlanet-Certificate.pdf) · [Verified credentials](https://fejan-khan-analytics.broadboar256.chatgpt.site/#credentials)
+[Internship report](ApexPlanet-Report.pdf) · [Capstone slides](ApexPlanet-Capstone.pdf) · [Completion certificate](ApexPlanet-Certificate.pdf) · [Verified credentials](https://fejankhann.vercel.app/#credentials)
 
 ## Run the portfolio locally
 
@@ -80,3 +80,4 @@ On Windows, you can use `py` in place of `python`. Open [localhost:8000](http://
 | JPG, MP4 and PDF files | Profile photo, screenshots, recorded demos, resume and internship documents |
 
 Keep the files together at the repository root so the relative links work. The contact form opens a draft in the visitor’s email app or Gmail. The visitor reviews and sends the message.
+
